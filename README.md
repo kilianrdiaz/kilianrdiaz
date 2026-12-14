@@ -1,4 +1,4 @@
-# Hi, I'm Kilian 👋
+# Hi, I'm Kilian 🤭
 
 **Backend developer in training at [42 Barcelona](https://www.42barcelona.com/)**, currently surfing through Outter Core projects.
 
