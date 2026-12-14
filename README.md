@@ -8,11 +8,11 @@
 
 ## Tech stack
 
-**Languages:** C · C++ · TypeScript · JavaScript · Bash
-**Backend:** NestJS · Node.js · Prisma · Socket.IO
-**Databases:** PostgreSQL
-**Frontend:** React · HTML · CSS
-**Tools:** Git · Docker · Linux · nginx
+- **Languages:** C · C++ · TypeScript · JavaScript · Bash
+- **Backend:** NestJS · Node.js · Prisma · Socket.IO
+- **Databases:** PostgreSQL
+- **Frontend:** React · HTML · CSS
+- **Tools:** Git · Docker · Linux · nginx
 
 ## Contact
 
