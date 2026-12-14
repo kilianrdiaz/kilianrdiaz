@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kilian 👋
 
-<!--
-**kilianrdiaz/kilianrdiaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend developer in training at [42 Barcelona](https://www.42barcelona.com/)**, currently surfing through Outter Core projects.
 
-Here are some ideas to get you started:
+- 🔧 Focused on **backend**: APIs, authentication, databases and containerised services
+- 📈 Growing in **databases** and **AI**
+- 🌍 Spanish & Catalan (native) · English (C1) · German (B1)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Languages:** C · C++ · TypeScript · JavaScript · Bash
+**Backend:** NestJS · Node.js · Prisma · Socket.IO
+**Databases:** PostgreSQL
+**Frontend:** React · HTML · CSS
+**Tools:** Git · Docker · Linux · nginx
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-PROFILE/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:YOUR@EMAIL)
